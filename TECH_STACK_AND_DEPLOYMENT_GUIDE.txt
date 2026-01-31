@@ -1,0 +1,58 @@
+Restaurant Management System - Tech Stack and Setup Guide
+
+TECH STACK USED
+
+Backend: Node.js, Express.js, MySQL2, JWT for auth
+Frontend: React, Tailwind CSS
+Database: MySQL
+
+
+HOW TO RUN LOCALLY
+
+1. Install Node.js if you dont have it
+
+2. Backend setup:
+   - Open terminal, go to backend folder
+   - Run: npm install
+   - Check .env file has correct database details
+   - Run schema.sql on your MySQL database to create tables
+   - Run: npm start
+   - Server starts on port 5000
+
+3. Frontend setup:
+   - Open new terminal, go to frontend folder
+   - Run: npm install
+   - Run: npm start
+   - Opens on localhost:3000
+
+4. Login details:
+   - Admin: admin@restaurant.com / admin123
+   - Or register new customer account
+
+
+HOW TO DEPLOY
+
+Backend:
+- Upload backend folder to server (like DigitalOcean, AWS, etc)
+- Install Node.js on server
+- Run npm install
+- Use PM2 to keep server running: pm2 start server.js
+
+Frontend:
+- Change API URL in src/services/api.js to your server IP
+- Run: npm run build
+- Upload build folder to Netlify or Vercel
+
+Database:
+- Run schema.sql on production MySQL database
+- Update .env with production database credentials
+
+MAIN FEATURES
+
+Customer: Register, login, browse menu, add to cart, checkout, view orders
+Admin: Dashboard with stats, accept/cancel orders, add/edit/delete menu items
+
+Payment gateway is placeholder only as per requirements.
+
+
+Written by: Krish
